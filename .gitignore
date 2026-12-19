@@ -1,0 +1,11 @@
+/build/
+*.exe
+*.pdb
+*.zip
+*.user
+.vs/
+Browser/
+slots.txt
+games.tsv
+.env
+.env.*
